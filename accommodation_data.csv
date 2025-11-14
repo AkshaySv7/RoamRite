@@ -1,0 +1,281 @@
+District,Accommodation Name,Price,Room Type,Amenities,Image,Map Link
+Thiruvananthapuram,Green Garden Resort,6826,Suites,"Swimming Pool, Restaurant, Bar, Gym",images/image15.jpeg,View in Map
+Thiruvananthapuram,Vineyard Villas,7130,Deluxe,"Bar, Spa, Restaurant, Parking",images/image6.jpeg,View in Map
+Thiruvananthapuram,Green Garden Resort,9109,Suites,"Parking, Free Wi-Fi, Restaurant, Pet Friendly",images/image16.jpeg,View in Map
+Thiruvananthapuram,Lakeside Hotel,5617,Deluxe,"Bar, AC, Free Wi-Fi, Pet Friendly",images/image5.jpeg,View in Map
+Thiruvananthapuram,Royal Palm Resort,7879,Deluxe,"Pet Friendly, Spa, AC, Gym",images/image18.jpeg,View in Map
+Thiruvananthapuram,Heritage Retreat,6704,Deluxe,"Bar, Parking, Free Wi-Fi, Swimming Pool",images/image6.jpeg,View in Map
+Thiruvananthapuram,City Tower Hotel,4405,Deluxe,"Bar, Swimming Pool, Gym, Pet Friendly",images/image1.jpeg,View in Map
+Thiruvananthapuram,Heritage Retreat,3609,King Room,"Restaurant, Spa, Gym, Bar",images/image5.jpeg,View in Map
+Thiruvananthapuram,Heritage Retreat,8134,Deluxe,"Spa, Bar, Free Wi-Fi, Gym",images/image4.jpeg,View in Map
+Thiruvananthapuram,Coastal Breeze Hotel,5965,King Room,"Restaurant, Pet Friendly, AC, Swimming Pool",images/image16.jpeg,View in Map
+Thiruvananthapuram,Royal Palm Resort,8728,King Room,"Spa, Free Wi-Fi, Parking, Restaurant",images/image11.jpeg,View in Map
+Thiruvananthapuram,Heritage Retreat,4971,King Room,"Spa, Swimming Pool, Gym, Pet Friendly",images/image8.jpeg,View in Map
+Thiruvananthapuram,Coastal Breeze Hotel,4203,Suites,"Parking, Gym, Swimming Pool, Spa",images/image12.jpeg,View in Map
+Thiruvananthapuram,Sunset Resort,7620,Suites,"Swimming Pool, Free Wi-Fi, Spa, Pet Friendly",images/image1.jpeg,View in Map
+Thiruvananthapuram,Royal Palm Resort,9120,Suites,"Free Wi-Fi, Gym, Spa, Pet Friendly",images/image19.jpeg,View in Map
+Thiruvananthapuram,Sunset Resort,3338,King Room,"Free Wi-Fi, Restaurant, Bar, Gym",images/image17.jpeg,View in Map
+Thiruvananthapuram,Beachside Paradise,4648,Deluxe,"Swimming Pool, Pet Friendly, Parking, Restaurant",images/image10.jpeg,View in Map
+Thiruvananthapuram,Sunset Resort,9805,King Room,"Free Wi-Fi, Restaurant, Bar, Swimming Pool",images/image16.jpeg,View in Map
+Thiruvananthapuram,Coastal Breeze Hotel,8652,Suites,"Restaurant, Free Wi-Fi, Parking, Bar",images/image9.jpeg,View in Map
+Thiruvananthapuram,Mountain View Inn,5054,Deluxe,"AC, Pet Friendly, Free Wi-Fi, Bar",images/image6.jpeg,View in Map
+Kollam,Royal Palm Resort,5929,King Room,"Spa, Bar, Swimming Pool, Free Wi-Fi",images/image1.jpeg,View in Map
+Kollam,Beachside Paradise,8707,Suites,"Gym, AC, Restaurant, Spa",images/image11.jpeg,View in Map
+Kollam,Green Garden Resort,5377,Deluxe,"Spa, Bar, Pet Friendly, Gym",images/image17.jpeg,View in Map
+Kollam,Sunset Resort,5287,Suites,"Free Wi-Fi, Bar, AC, Pet Friendly",images/image17.jpeg,View in Map
+Kollam,Mountain View Inn,3503,King Room,"Restaurant, Pet Friendly, Gym, Parking",images/image11.jpeg,View in Map
+Kollam,Beachside Paradise,4148,Suites,"Restaurant, Gym, Pet Friendly, Spa",images/image8.jpeg,View in Map
+Kollam,Vineyard Villas,3026,Deluxe,"Bar, Spa, Parking, AC",images/image16.jpeg,View in Map
+Kollam,Mountain View Inn,5263,King Room,"Parking, Spa, Gym, Free Wi-Fi",images/image1.jpeg,View in Map
+Kollam,Coastal Breeze Hotel,3789,King Room,"AC, Gym, Swimming Pool, Parking",images/image16.jpeg,View in Map
+Kollam,Heritage Retreat,3685,Deluxe,"AC, Parking, Bar, Gym",images/image6.jpeg,View in Map
+Kollam,Green Garden Resort,5637,Suites,"Restaurant, Spa, AC, Pet Friendly",images/image14.jpeg,View in Map
+Kollam,City Tower Hotel,8146,Deluxe,"Parking, Free Wi-Fi, AC, Pet Friendly",images/image19.jpeg,View in Map
+Kollam,Green Garden Resort,8848,King Room,"AC, Spa, Parking, Restaurant",images/image19.jpeg,View in Map
+Kollam,Vineyard Villas,6958,Suites,"Swimming Pool, Parking, AC, Spa",images/image18.jpeg,View in Map
+Kollam,City Tower Hotel,9166,Deluxe,"Spa, Gym, Restaurant, Bar",images/image5.jpeg,View in Map
+Kollam,Coastal Breeze Hotel,8806,King Room,"Swimming Pool, Parking, Free Wi-Fi, Spa",images/image14.jpeg,View in Map
+Kollam,Lakeside Hotel,9743,King Room,"Gym, Parking, Free Wi-Fi, Swimming Pool",images/image3.jpeg,View in Map
+Kollam,Heritage Retreat,7113,Suites,"Pet Friendly, Swimming Pool, Parking, AC",images/image3.jpeg,View in Map
+Kollam,Royal Palm Resort,3738,Suites,"Restaurant, Free Wi-Fi, Bar, Spa",images/image12.jpeg,View in Map
+Kollam,Heritage Retreat,4754,Suites,"Spa, Pet Friendly, Free Wi-Fi, AC",images/image11.jpeg,View in Map
+Pathanamthitta,Lakeside Hotel,4693,King Room,"Swimming Pool, Bar, Free Wi-Fi, Pet Friendly",images/image9.jpeg,View in Map
+Pathanamthitta,Beachside Paradise,4673,Suites,"Bar, Spa, Gym, Restaurant",images/image3.jpeg,View in Map
+Pathanamthitta,Heritage Retreat,5802,Deluxe,"Free Wi-Fi, Pet Friendly, Swimming Pool, AC",images/image8.jpeg,View in Map
+Pathanamthitta,Vineyard Villas,6090,Deluxe,"Spa, Swimming Pool, AC, Pet Friendly",images/image20.jpeg,View in Map
+Pathanamthitta,City Tower Hotel,4494,Deluxe,"Restaurant, Pet Friendly, Spa, Parking",images/image15.jpeg,View in Map
+Pathanamthitta,Mountain View Inn,3546,King Room,"Gym, AC, Parking, Spa, Free Wi-Fi",images/image8.jpeg,View in Map
+Pathanamthitta,City Tower Hotel,3957,King Room,"AC, Free Wi-Fi, Swimming Pool, Bar",images/image17.jpeg,View in Map
+Pathanamthitta,Green Garden Resort,7114,Suites,"Gym, Pet Friendly, Swimming Pool, Restaurant",images/image17.jpeg,View in Map
+Pathanamthitta,Vineyard Villas,5035,King Room,"Bar, AC, Restaurant, Gym",images/image3.jpeg,View in Map
+Pathanamthitta,Beachside Paradise,7288,King Room,"Swimming Pool, Parking, Pet Friendly, Free Wi-Fi",images/image19.jpeg,View in Map
+Pathanamthitta,Lakeside Hotel,4834,King Room,"Bar, Restaurant, AC, Swimming Pool",images/image15.jpeg,View in Map
+Pathanamthitta,Sunset Resort,9379,King Room,"Bar, Free Wi-Fi, Spa, Gym",images/image9.jpeg,View in Map
+Pathanamthitta,Heritage Retreat,4616,Suites,"Bar, Free Wi-Fi, AC, Swimming Pool",images/image3.jpeg,View in Map
+Pathanamthitta,Royal Palm Resort,7329,Suites,"Restaurant, Bar, Swimming Pool, Gym",images/image17.jpeg,View in Map
+Pathanamthitta,Green Garden Resort,3636,Deluxe,"Gym, Pet Friendly, AC, Bar",images/image4.jpeg,View in Map
+Pathanamthitta,Royal Palm Resort,3216,King Room,"Free Wi-Fi, AC, Parking, Bar",images/image12.jpeg,View in Map
+Pathanamthitta,Mountain View Inn,8132,Suites,"AC, Pet Friendly, Bar, Gym",images/image8.jpeg,View in Map
+Pathanamthitta,Green Garden Resort,5130,Deluxe,"Bar, Pet Friendly, Gym, Swimming Pool",images/image15.jpeg,View in Map
+Pathanamthitta,Beachside Paradise,5172,Deluxe,"Free Wi-Fi, Pet Friendly, AC, Restaurant",images/image18.jpeg,View in Map
+Pathanamthitta,Beachside Paradise,9720,Deluxe,"Spa, Gym, Restaurant, AC",images/image14.jpeg,View in Map
+Alappuzha,Royal Palm Resort,7714,King Room,"Parking, Swimming Pool, AC, Pet Friendly",images/image4.jpeg,View in Map
+Alappuzha,Vineyard Villas,7296,Deluxe,"Pet Friendly, Gym, Restaurant, Parking",images/image5.jpeg,View in Map
+Alappuzha,Sunset Resort,5172,Deluxe,"Bar, Gym, Free Wi-Fi, Spa",images/image7.jpeg,View in Map
+Alappuzha,Sunset Resort,4668,Deluxe,"Bar, Restaurant, Spa, Free Wi-Fi",images/image8.jpeg,View in Map
+Alappuzha,Green Garden Resort,8413,King Room,"Spa, Swimming Pool, Gym, Restaurant",images/image11.jpeg,View in Map
+Alappuzha,City Tower Hotel,7560,Deluxe,"Spa, Bar, AC, Swimming Pool",images/image19.jpeg,View in Map
+Alappuzha,Coastal Breeze Hotel,9355,King Room,"Pet Friendly, Parking, Swimming Pool, Free Wi-Fi",images/image10.jpeg,View in Map
+Alappuzha,Beachside Paradise,8792,Deluxe,"Gym, Swimming Pool, Parking, Pet Friendly",images/image10.jpeg,View in Map
+Alappuzha,Vineyard Villas,4290,Deluxe,"Swimming Pool, Restaurant, Free Wi-Fi, AC",images/image6.jpeg,View in Map
+Alappuzha,Heritage Retreat,8739,Suites,"Free Wi-Fi, Spa, Restaurant, Gym",images/image18.jpeg,View in Map
+Alappuzha,City Tower Hotel,4225,Suites,"Pet Friendly, Free Wi-Fi, AC, Parking",images/image14.jpeg,View in Map
+Alappuzha,Vineyard Villas,8798,Suites,"Parking, Swimming Pool, Bar, Pet Friendly",images/image10.jpeg,View in Map
+Alappuzha,Beachside Paradise,4086,Deluxe,"Bar, AC, Restaurant, Gym",images/image2.jpeg,View in Map
+Alappuzha,Mountain View Inn,4092,Deluxe,"Swimming Pool, Restaurant, AC, Gym",images/image5.jpeg,View in Map
+Alappuzha,City Tower Hotel,6346,Deluxe,"Gym, Bar, Pet Friendly, Restaurant",images/image12.jpeg,View in Map
+Alappuzha,Coastal Breeze Hotel,4608,King Room,"Spa, Pet Friendly, Free Wi-Fi, Restaurant",images/image7.jpeg,View in Map
+Alappuzha,Mountain View Inn,9736,Deluxe,"Swimming Pool, Pet Friendly, Spa, Free Wi-Fi",images/image12.jpeg,View in Map
+Alappuzha,Sunset Resort,6669,King Room,"Restaurant, Pet Friendly, Parking, AC",images/image14.jpeg,View in Map
+Alappuzha,Coastal Breeze Hotel,9158,Suites,"Bar, Spa, Swimming Pool, Pet Friendly",images/image4.jpeg,View in Map
+Alappuzha,Royal Palm Resort,3852,King Room,"Free Wi-Fi, AC, Gym, Restaurant",images/image20.jpeg,View in Map
+Kottayam,Vineyard Villas,8546,Suites,"Parking, Swimming Pool, Bar, Spa",images/image7.jpeg,View in Map
+Kottayam,Royal Palm Resort,9145,Deluxe,"Parking, Pet Friendly, Gym, AC",images/image5.jpeg,View in Map
+Kottayam,Lakeside Hotel,5064,Suites,"Pet Friendly, Free Wi-Fi, Spa, Gym",images/image7.jpeg,View in Map
+Kottayam,Royal Palm Resort,9760,Deluxe,"Free Wi-Fi, Parking, AC, Pet Friendly",images/image18.jpeg,View in Map
+Kottayam,Mountain View Inn,4197,Deluxe,"Pet Friendly, Restaurant, Gym, Free Wi-Fi",images/image7.jpeg,View in Map
+Kottayam,Lakeside Hotel,7841,Deluxe,"Free Wi-Fi, Parking, Bar, Gym",images/image10.jpeg,View in Map
+Kottayam,Sunset Resort,6901,Suites,"Bar, Gym, Spa, Swimming Pool",images/image18.jpeg,View in Map
+Kottayam,Sunset Resort,9433,Deluxe,"Gym, Swimming Pool, Bar, Restaurant",images/image11.jpeg,View in Map
+Kottayam,Coastal Breeze Hotel,7753,Suites,"Gym, Bar, Pet Friendly, Free Wi-Fi",images/image6.jpeg,View in Map
+Kottayam,City Tower Hotel,7661,King Room,"Bar, AC, Gym, Pet Friendly",images/image13.jpeg,View in Map
+Kottayam,Green Garden Resort,6783,Deluxe,"Spa, AC, Swimming Pool, Parking",images/image15.jpeg,View in Map
+Kottayam,City Tower Hotel,6005,Suites,"Parking, Bar, Restaurant, Gym",images/image12.jpeg,View in Map
+Kottayam,Vineyard Villas,3180,Deluxe,"AC, Pet Friendly, Parking, Free Wi-Fi",images/image15.jpeg,View in Map
+Kottayam,Beachside Paradise,5861,Suites,"Parking, Spa, Free Wi-Fi, Bar",images/image15.jpeg,View in Map
+Kottayam,Royal Palm Resort,5249,Deluxe,"Free Wi-Fi, Pet Friendly, Spa, Parking",images/image19.jpeg,View in Map
+Kottayam,Lakeside Hotel,9592,Suites,"Spa, Gym, Restaurant, Swimming Pool",images/image17.jpeg,View in Map
+Kottayam,Sunset Resort,7901,Deluxe,"Spa, Gym, AC, Parking",images/image15.jpeg,View in Map
+Kottayam,Royal Palm Resort,8679,King Room,"Swimming Pool, Gym, Bar, Restaurant",images/image12.jpeg,View in Map
+Kottayam,Coastal Breeze Hotel,5378,Deluxe,"Restaurant, AC, Spa, Parking",images/image19.jpeg,View in Map
+Kottayam,Green Garden Resort,9389,Suites,"Free Wi-Fi, Spa, Restaurant, Parking",images/image13.jpeg,View in Map
+Idukki,Vineyard Villas,6085,Deluxe,"Bar, Gym, AC, Spa",images/image10.jpeg,View in Map
+Idukki,Coastal Breeze Hotel,3964,Deluxe,"Restaurant, Spa, Free Wi-Fi, Pet Friendly",images/image3.jpeg,View in Map
+Idukki,Heritage Retreat,6134,Suites,"Restaurant, AC, Swimming Pool, Gym",images/image20.jpeg,View in Map
+Idukki,Vineyard Villas,8962,Deluxe,"Parking, Bar, AC, Spa",images/image15.jpeg,View in Map
+Idukki,Vineyard Villas,5434,King Room,"Gym, Bar, AC, Parking",images/image20.jpeg,View in Map
+Idukki,Beachside Paradise,6699,King Room,"Spa, AC, Bar, Restaurant",images/image16.jpeg,View in Map
+Idukki,Beachside Paradise,8780,Suites,"Bar, Free Wi-Fi, Parking, Gym",images/image10.jpeg,View in Map
+Idukki,Heritage Retreat,5881,Suites,"Spa, Free Wi-Fi, AC, Restaurant",images/image2.jpeg,View in Map
+Idukki,Beachside Paradise,5168,King Room,"Parking, Spa, Free Wi-Fi, Gym",images/image9.jpeg,View in Map
+Idukki,Lakeside Hotel,9013,Suites,"Free Wi-Fi, Pet Friendly, Parking, Bar",images/image20.jpeg,View in Map
+Idukki,Coastal Breeze Hotel,4465,Suites,"Pet Friendly, Restaurant, Parking, Spa",images/image14.jpeg,View in Map
+Idukki,Green Garden Resort,7259,Suites,"Free Wi-Fi, Restaurant, AC, Pet Friendly",images/image16.jpeg,View in Map
+Idukki,Sunset Resort,3251,Deluxe,"Gym, Pet Friendly, Free Wi-Fi, AC",images/image20.jpeg,View in Map
+Idukki,Lakeside Hotel,8246,King Room,"Gym, Restaurant, Parking, Pet Friendly",images/image6.jpeg,View in Map
+Idukki,Vineyard Villas,8593,Suites,"Pet Friendly, AC, Bar, Free Wi-Fi",images/image3.jpeg,View in Map
+Idukki,Beachside Paradise,4353,Suites,"Parking, Spa, Free Wi-Fi, Swimming Pool",images/image5.jpeg,View in Map
+Idukki,Coastal Breeze Hotel,8158,King Room,"Swimming Pool, Gym, Bar, Spa",images/image10.jpeg,View in Map
+Idukki,Coastal Breeze Hotel,7403,Suites,"Bar, Swimming Pool, AC, Spa",images/image10.jpeg,View in Map
+Idukki,Royal Palm Resort,5731,Deluxe,"Bar, Spa, Parking, Gym",images/image19.jpeg,View in Map
+Idukki,Coastal Breeze Hotel,6043,Deluxe,"AC, Pet Friendly, Free Wi-Fi, Parking",images/image20.jpeg,View in Map
+Ernakulam,Heritage Retreat,7760,Suites,"AC, Swimming Pool, Pet Friendly, Restaurant",images/image14.jpeg,View in Map
+Ernakulam,City Tower Hotel,7021,Deluxe,"AC, Spa, Bar, Gym",images/image10.jpeg,View in Map
+Ernakulam,Heritage Retreat,8182,King Room,"Gym, Pet Friendly, Swimming Pool, Bar",images/image10.jpeg,View in Map
+Ernakulam,Lakeside Hotel,5372,King Room,"Parking, Spa, Free Wi-Fi, AC",images/image4.jpeg,View in Map
+Ernakulam,City Tower Hotel,9369,Suites,"Free Wi-Fi, Spa, Parking, Restaurant",images/image11.jpeg,View in Map
+Ernakulam,Royal Palm Resort,8403,Deluxe,"Gym, Pet Friendly, AC, Spa",images/image13.jpeg,View in Map
+Ernakulam,City Tower Hotel,9462,Suites,"Parking, Spa, Bar, Restaurant",images/image20.jpeg,View in Map
+Ernakulam,Lakeside Hotel,9985,Suites,"AC, Gym, Pet Friendly, Parking",images/image11.jpeg,View in Map
+Ernakulam,Sunset Resort,9281,Deluxe,"Spa, Free Wi-Fi, Bar, Restaurant",images/image5.jpeg,View in Map
+Ernakulam,Sunset Resort,7881,Deluxe,"Pet Friendly, Swimming Pool, Spa, Free Wi-Fi",images/image18.jpeg,View in Map
+Ernakulam,Beachside Paradise,9400,Deluxe,"Gym, Pet Friendly, Restaurant, Free Wi-Fi",images/image20.jpeg,View in Map
+Ernakulam,Beachside Paradise,9040,King Room,"Swimming Pool, Bar, Gym, Pet Friendly",images/image1.jpeg,View in Map
+Ernakulam,Beachside Paradise,5003,Suites,"Swimming Pool, Free Wi-Fi, Bar, Restaurant",images/image4.jpeg,View in Map
+Ernakulam,Heritage Retreat,7196,Deluxe,"Restaurant, Free Wi-Fi, Gym, AC",images/image16.jpeg,View in Map
+Ernakulam,Beachside Paradise,6339,Deluxe,"Swimming Pool, Pet Friendly, Parking, Bar",images/image19.jpeg,View in Map
+Ernakulam,Vineyard Villas,5139,Suites,"Bar, Pet Friendly, AC, Parking",images/image12.jpeg,View in Map
+Ernakulam,Beachside Paradise,9071,Suites,"Bar, Gym, AC, Restaurant",images/image8.jpeg,View in Map
+Ernakulam,Vineyard Villas,3434,King Room,"Parking, AC, Gym, Pet Friendly",images/image16.jpeg,View in Map
+Ernakulam,Coastal Breeze Hotel,7102,King Room,"Gym, AC, Swimming Pool, Pet Friendly",images/image19.jpeg,View in Map
+Ernakulam,City Tower Hotel,6765,King Room,"Restaurant, Bar, AC, Pet Friendly",images/image9.jpeg,View in Map
+Thrissur,Green Garden Resort,9404,Deluxe,"Bar, Swimming Pool, Restaurant, Parking",images/image10.jpeg,View in Map
+Thrissur,Royal Palm Resort,7268,Deluxe,"AC, Bar, Swimming Pool, Pet Friendly",images/image11.jpeg,View in Map
+Thrissur,Mountain View Inn,9513,Suites,"Free Wi-Fi, Spa, Parking, Pet Friendly",images/image10.jpeg,View in Map
+Thrissur,Royal Palm Resort,3544,Deluxe,"Spa, Gym, Free Wi-Fi, Pet Friendly",images/image10.jpeg,View in Map
+Thrissur,Vineyard Villas,5608,Deluxe,"Gym, Bar, Parking, Spa",images/image17.jpeg,View in Map
+Thrissur,Sunset Resort,3304,Deluxe,"Spa, Swimming Pool, Free Wi-Fi, Restaurant",images/image9.jpeg,View in Map
+Thrissur,Lakeside Hotel,6200,King Room,"AC, Bar, Swimming Pool, Spa",images/image10.jpeg,View in Map
+Thrissur,Green Garden Resort,7550,King Room,"Pet Friendly, AC, Restaurant, Bar",images/image1.jpeg,View in Map
+Thrissur,Mountain View Inn,4548,Deluxe,"Bar, Swimming Pool, Restaurant, Spa",images/image7.jpeg,View in Map
+Thrissur,Coastal Breeze Hotel,6464,King Room,"Parking, Spa, AC, Bar",images/image19.jpeg,View in Map
+Thrissur,Royal Palm Resort,9803,Suites,"Gym, Restaurant, Parking, AC",images/image5.jpeg,View in Map
+Thrissur,Coastal Breeze Hotel,3005,Deluxe,"Gym, Pet Friendly, Swimming Pool, Spa",images/image5.jpeg,View in Map
+Thrissur,Royal Palm Resort,8283,Deluxe,"Restaurant, Parking, Pet Friendly, Free Wi-Fi",images/image13.jpeg,View in Map
+Thrissur,Coastal Breeze Hotel,3762,Deluxe,"AC, Free Wi-Fi, Bar, Restaurant",images/image10.jpeg,View in Map
+Thrissur,Sunset Resort,6018,Deluxe,"Parking, AC, Spa, Pet Friendly",images/image19.jpeg,View in Map
+Thrissur,Royal Palm Resort,7887,King Room,"AC, Restaurant, Free Wi-Fi, Pet Friendly",images/image5.jpeg,View in Map
+Thrissur,Green Garden Resort,4880,Deluxe,"Pet Friendly, Restaurant, Spa, Free Wi-Fi",images/image17.jpeg,View in Map
+Thrissur,Heritage Retreat,9647,Deluxe,"Swimming Pool, Spa, Pet Friendly, Bar",images/image9.jpeg,View in Map
+Thrissur,Lakeside Hotel,7542,Deluxe,"Free Wi-Fi, Swimming Pool, Parking, Gym",images/image4.jpeg,View in Map
+Thrissur,Royal Palm Resort,3673,Suites,"Swimming Pool, Gym, AC, Bar",images/image6.jpeg,View in Map
+Palakkad,Royal Palm Resort,6458,Deluxe,"Swimming Pool, Free Wi-Fi, Restaurant, Parking",images/image14.jpeg,View in Map
+Palakkad,Lakeside Hotel,3530,Deluxe,"Free Wi-Fi, Pet Friendly, Bar, Gym",images/image18.jpeg,View in Map
+Palakkad,Heritage Retreat,9638,Deluxe,"Pet Friendly, Gym, Parking, Restaurant",images/image17.jpeg,View in Map
+Palakkad,Lakeside Hotel,3615,Deluxe,"Spa, AC, Bar, Free Wi-Fi",images/image11.jpeg,View in Map
+Palakkad,Mountain View Inn,8889,Deluxe,"AC, Parking, Pet Friendly, Spa",images/image12.jpeg,View in Map
+Palakkad,Green Garden Resort,7543,Deluxe,"Gym, Pet Friendly, Parking, Spa",images/image1.jpeg,View in Map
+Palakkad,City Tower Hotel,7430,King Room,"Pet Friendly, AC, Bar, Restaurant",images/image4.jpeg,View in Map
+Palakkad,Green Garden Resort,5569,Suites,"Swimming Pool, Bar, Free Wi-Fi, Parking",images/image4.jpeg,View in Map
+Palakkad,Green Garden Resort,7448,Deluxe,"Pet Friendly, Spa, Restaurant, Parking",images/image13.jpeg,View in Map
+Palakkad,Green Garden Resort,9745,Suites,"Bar, Swimming Pool, Free Wi-Fi, Gym",images/image10.jpeg,View in Map
+Palakkad,Sunset Resort,6028,Suites,"Bar, Spa, Pet Friendly, Parking",images/image13.jpeg,View in Map
+Palakkad,Vineyard Villas,6431,Suites,"Gym, Bar, AC, Parking",images/image17.jpeg,View in Map
+Palakkad,Green Garden Resort,4410,Deluxe,"Gym, Free Wi-Fi, AC, Pet Friendly",images/image10.jpeg,View in Map
+Palakkad,Vineyard Villas,7035,King Room,"AC, Restaurant, Gym, Free Wi-Fi",images/image17.jpeg,View in Map
+Palakkad,Sunset Resort,8643,King Room,"Free Wi-Fi, Restaurant, Gym, Bar",images/image4.jpeg,View in Map
+Palakkad,Sunset Resort,4794,Deluxe,"Restaurant, Pet Friendly, Swimming Pool, Parking",images/image19.jpeg,View in Map
+Palakkad,Heritage Retreat,3976,King Room,"Parking, Swimming Pool, Gym, Bar",images/image12.jpeg,View in Map
+Palakkad,Coastal Breeze Hotel,5786,Suites,"Gym, Spa, Pet Friendly, Restaurant",images/image12.jpeg,View in Map
+Palakkad,Beachside Paradise,9699,Deluxe,"AC, Parking, Free Wi-Fi, Spa",images/image7.jpeg,View in Map
+Palakkad,Royal Palm Resort,7354,Suites,"Swimming Pool, Bar, Parking, Gym",images/image14.jpeg,View in Map
+Malappuram,Green Garden Resort,9267,King Room,"Restaurant, Free Wi-Fi, Parking, Gym",images/image6.jpeg,View in Map
+Malappuram,Lakeside Hotel,6293,King Room,"Gym, Restaurant, Free Wi-Fi, Swimming Pool",images/image8.jpeg,View in Map
+Malappuram,Coastal Breeze Hotel,3206,Suites,"Pet Friendly, Bar, Gym, Free Wi-Fi",images/image11.jpeg,View in Map
+Malappuram,Vineyard Villas,8024,King Room,"Parking, Spa, Gym, Swimming Pool",images/image9.jpeg,View in Map
+Malappuram,Vineyard Villas,5994,Deluxe,"AC, Free Wi-Fi, Gym, Pet Friendly",images/image10.jpeg,View in Map
+Malappuram,Vineyard Villas,7123,Deluxe,"Bar, Parking, AC, Spa",images/image5.jpeg,View in Map
+Malappuram,Royal Palm Resort,7241,Deluxe,"Restaurant, Parking, AC, Swimming Pool",images/image9.jpeg,View in Map
+Malappuram,Vineyard Villas,9884,King Room,"Parking, Free Wi-Fi, Gym, Restaurant",images/image19.jpeg,View in Map
+Malappuram,Coastal Breeze Hotel,4301,King Room,"Gym, Swimming Pool, Parking, Bar",images/image15.jpeg,View in Map
+Malappuram,Royal Palm Resort,7561,Deluxe,"Gym, Restaurant, Bar, Free Wi-Fi",images/image10.jpeg,View in Map
+Malappuram,Green Garden Resort,5808,Suites,"Spa, Free Wi-Fi, Swimming Pool, Gym",images/image5.jpeg,View in Map
+Malappuram,City Tower Hotel,9515,Suites,"Spa, Bar, Swimming Pool, Gym",images/image20.jpeg,View in Map
+Malappuram,Green Garden Resort,3580,Suites,"Spa, Gym, Restaurant, Parking",images/image17.jpeg,View in Map
+Malappuram,Sunset Resort,5814,Deluxe,"Restaurant, Bar, Free Wi-Fi, Spa",images/image5.jpeg,View in Map
+Malappuram,Royal Palm Resort,7890,Deluxe,"Bar, Swimming Pool, Gym, Spa",images/image14.jpeg,View in Map
+Malappuram,Coastal Breeze Hotel,7189,King Room,"Spa, AC, Pet Friendly, Free Wi-Fi",images/image12.jpeg,View in Map
+Malappuram,Mountain View Inn,8299,King Room,"Parking, Bar, Gym, Restaurant",images/image3.jpeg,View in Map
+Malappuram,Green Garden Resort,3295,Suites,"Free Wi-Fi, Bar, Pet Friendly, Restaurant",images/image15.jpeg,View in Map
+Malappuram,Vineyard Villas,9784,Suites,"Gym, Swimming Pool, Pet Friendly, Free Wi-Fi",images/image19.jpeg,View in Map
+Malappuram,Lakeside Hotel,9258,Deluxe,"Gym, Parking, Spa, Restaurant",images/image4.jpeg,View in Map
+Kozhikode,Royal Palm Resort,5040,King Room,"Pet Friendly, Parking, Gym, Swimming Pool",images/image5.jpeg,View in Map
+Kozhikode,City Tower Hotel,8588,Suites,"Parking, Pet Friendly, Free Wi-Fi, Swimming Pool",images/image6.jpeg,View in Map
+Kozhikode,City Tower Hotel,8496,King Room,"Restaurant, Pet Friendly, Bar, Spa",images/image5.jpeg,View in Map
+Kozhikode,Beachside Paradise,6042,Deluxe,"Restaurant, Parking, Pet Friendly, AC",images/image16.jpeg,View in Map
+Kozhikode,Coastal Breeze Hotel,5663,Suites,"Restaurant, Pet Friendly, Gym, Spa",images/image9.jpeg,View in Map
+Kozhikode,Green Garden Resort,7758,Deluxe,"Bar, Swimming Pool, Free Wi-Fi, Pet Friendly",images/image19.jpeg,View in Map
+Kozhikode,City Tower Hotel,7649,King Room,"Gym, Free Wi-Fi, Restaurant, Pet Friendly",images/image2.jpeg,View in Map
+Kozhikode,Beachside Paradise,5054,Deluxe,"Free Wi-Fi, Restaurant, Swimming Pool, Gym",images/image19.jpeg,View in Map
+Kozhikode,Mountain View Inn,7340,Suites,"Parking, Swimming Pool, Free Wi-Fi, Spa",images/image20.jpeg,View in Map
+Kozhikode,Mountain View Inn,6339,King Room,"Pet Friendly, Free Wi-Fi, Parking, Swimming Pool",images/image17.jpeg,View in Map
+Kozhikode,Beachside Paradise,3503,Suites,"Restaurant, Free Wi-Fi, Pet Friendly, Parking",images/image16.jpeg,View in Map
+Kozhikode,Lakeside Hotel,3184,Suites,"Bar, Parking, Gym, Free Wi-Fi",images/image14.jpeg,View in Map
+Kozhikode,Beachside Paradise,8694,King Room,"Parking, Free Wi-Fi, Pet Friendly, AC",images/image20.jpeg,View in Map
+Kozhikode,Coastal Breeze Hotel,5083,Deluxe,"Parking, Free Wi-Fi, Spa, AC",images/image16.jpeg,View in Map
+Kozhikode,Coastal Breeze Hotel,8286,King Room,"Swimming Pool, Pet Friendly, Free Wi-Fi, Gym",images/image5.jpeg,View in Map
+Kozhikode,Coastal Breeze Hotel,7683,Suites,"Pet Friendly, AC, Restaurant, Gym",images/image19.jpeg,View in Map
+Kozhikode,Sunset Resort,8329,Suites,"Parking, AC, Free Wi-Fi, Swimming Pool",images/image3.jpeg,View in Map
+Kozhikode,Heritage Retreat,4092,King Room,"Free Wi-Fi, Gym, Parking, Pet Friendly",images/image10.jpeg,View in Map
+Kozhikode,Coastal Breeze Hotel,9458,Suites,"Spa, Pet Friendly, Bar, AC",images/image15.jpeg,View in Map
+Kozhikode,Green Garden Resort,6470,King Room,"Swimming Pool, Free Wi-Fi, Bar, Restaurant",images/image16.jpeg,View in Map
+Wayanad,Vineyard Villas,9078,Suites,"AC, Restaurant, Swimming Pool, Parking",images/image5.jpeg,View in Map
+Wayanad,Heritage Retreat,5032,Suites,"Gym, Bar, Free Wi-Fi, Spa",images/image19.jpeg,View in Map
+Wayanad,City Tower Hotel,3203,King Room,"Parking, Spa, Gym, Pet Friendly",images/image12.jpeg,View in Map
+Wayanad,Mountain View Inn,8238,King Room,"Gym, Pet Friendly, Bar, Free Wi-Fi",images/image11.jpeg,View in Map
+Wayanad,Vineyard Villas,8302,Deluxe,"Pet Friendly, Bar, AC, Restaurant",images/image18.jpeg,View in Map
+Wayanad,Beachside Paradise,8443,Deluxe,"Pet Friendly, Swimming Pool, Spa, Parking",images/image2.jpeg,View in Map
+Wayanad,Sunset Resort,7094,King Room,"Spa, Gym, Pet Friendly, Free Wi-Fi",images/image2.jpeg,View in Map
+Wayanad,Green Garden Resort,5211,Suites,"Free Wi-Fi, AC, Bar, Spa",images/image7.jpeg,View in Map
+Wayanad,Coastal Breeze Hotel,4570,Deluxe,"Gym, Bar, Swimming Pool, Restaurant",images/image14.jpeg,View in Map
+Wayanad,Coastal Breeze Hotel,7909,Suites,"Free Wi-Fi, AC, Bar, Spa",images/image19.jpeg,View in Map
+Wayanad,Sunset Resort,6539,Suites,"Pet Friendly, Swimming Pool, Free Wi-Fi, AC",images/image20.jpeg,View in Map
+Wayanad,Sunset Resort,8994,Deluxe,"Bar, Swimming Pool, Parking, Restaurant",images/image12.jpeg,View in Map
+Wayanad,Royal Palm Resort,8357,King Room,"Bar, Spa, Swimming Pool, Gym",images/image13.jpeg,View in Map
+Wayanad,City Tower Hotel,3889,King Room,"Swimming Pool, AC, Pet Friendly, Gym",images/image17.jpeg,View in Map
+Wayanad,Mountain View Inn,4252,Suites,"Gym, Free Wi-Fi, Restaurant, AC",images/image13.jpeg,View in Map
+Wayanad,Royal Palm Resort,8858,Deluxe,"Restaurant, Pet Friendly, AC, Free Wi-Fi",images/image4.jpeg,View in Map
+Wayanad,Beachside Paradise,7098,King Room,"AC, Bar, Gym, Restaurant",images/image7.jpeg,View in Map
+Wayanad,Mountain View Inn,5228,Deluxe,"Bar, AC, Restaurant, Spa",images/image7.jpeg,View in Map
+Wayanad,Beachside Paradise,9594,Suites,"AC, Restaurant, Pet Friendly, Swimming Pool",images/image4.jpeg,View in Map
+Wayanad,Heritage Retreat,3304,Suites,"AC, Bar, Swimming Pool, Free Wi-Fi",images/image14.jpeg,View in Map
+Kannur,Coastal Breeze Hotel,3953,King Room,"Parking, Restaurant, Pet Friendly, Spa",images/image20.jpeg,View in Map
+Kannur,Mountain View Inn,4844,King Room,"AC, Gym, Bar, Restaurant",images/image8.jpeg,View in Map
+Kannur,Coastal Breeze Hotel,5567,Suites,"Swimming Pool, Bar, Restaurant, Free Wi-Fi",images/image3.jpeg,View in Map
+Kannur,City Tower Hotel,8693,Deluxe,"Swimming Pool, Free Wi-Fi, Pet Friendly, Gym",images/image18.jpeg,View in Map
+Kannur,Royal Palm Resort,5798,King Room,"Gym, Free Wi-Fi, AC, Swimming Pool",images/image10.jpeg,View in Map
+Kannur,Beachside Paradise,4638,King Room,"Bar, Spa, Swimming Pool, Pet Friendly",images/image19.jpeg,View in Map
+Kannur,Heritage Retreat,3524,Suites,"Bar, Restaurant, Pet Friendly, Swimming Pool",images/image1.jpeg,View in Map
+Kannur,Coastal Breeze Hotel,4123,Deluxe,"Free Wi-Fi, Spa, AC, Swimming Pool",images/image17.jpeg,View in Map
+Kannur,Heritage Retreat,7562,King Room,"Gym, Swimming Pool, Free Wi-Fi, Spa",images/image6.jpeg,View in Map
+Kannur,Beachside Paradise,6628,Deluxe,"Pet Friendly, AC, Free Wi-Fi, Restaurant",images/image6.jpeg,View in Map
+Kannur,Coastal Breeze Hotel,9462,King Room,"AC, Parking, Restaurant, Pet Friendly",images/image11.jpeg,View in Map
+Kannur,Sunset Resort,4498,King Room,"AC, Restaurant, Pet Friendly, Bar",images/image19.jpeg,View in Map
+Kannur,Sunset Resort,6132,King Room,"Bar, Parking, AC, Swimming Pool",images/image13.jpeg,View in Map
+Kannur,Sunset Resort,3386,King Room,"AC, Swimming Pool, Gym, Pet Friendly",images/image6.jpeg,View in Map
+Kannur,Royal Palm Resort,7178,King Room,"Spa, Free Wi-Fi, AC, Bar",images/image6.jpeg,View in Map
+Kannur,Lakeside Hotel,3275,Suites,"Restaurant, Swimming Pool, Spa, AC",images/image16.jpeg,View in Map
+Kannur,Sunset Resort,9549,Deluxe,"Parking, Gym, Restaurant, AC",images/image5.jpeg,View in Map
+Kannur,Lakeside Hotel,7856,Suites,"AC, Pet Friendly, Spa, Restaurant",images/image20.jpeg,View in Map
+Kannur,City Tower Hotel,8305,Suites,"Pet Friendly, Spa, Bar, Free Wi-Fi",images/image12.jpeg,View in Map
+Kannur,City Tower Hotel,7109,King Room,"Restaurant, Free Wi-Fi, Spa, AC",images/image16.jpeg,View in Map
+Kasargod,City Tower Hotel,3897,Deluxe,"AC, Spa, Swimming Pool, Restaurant",images/image20.jpeg,View in Map
+Kasargod,Sunset Resort,8731,King Room,"Spa, Pet Friendly, Bar, AC",images/image1.jpeg,View in Map
+Kasargod,Vineyard Villas,4102,Suites,"AC, Restaurant, Spa, Pet Friendly",images/image4.jpeg,View in Map
+Kasargod,Sunset Resort,6919,Deluxe,"Free Wi-Fi, Parking, Gym, Restaurant",images/image8.jpeg,View in Map
+Kasargod,Green Garden Resort,6941,Suites,"AC, Bar, Gym, Free Wi-Fi",images/image12.jpeg,View in Map
+Kasargod,Vineyard Villas,9471,King Room,"Free Wi-Fi, Spa, Bar, Pet Friendly",images/image12.jpeg,View in Map
+Kasargod,Vineyard Villas,4733,Suites,"Parking, Pet Friendly, Swimming Pool, Spa",images/image10.jpeg,View in Map
+Kasargod,Lakeside Hotel,9659,Suites,"Parking, Pet Friendly, Spa, AC",images/image7.jpeg,View in Map
+Kasargod,City Tower Hotel,9921,Deluxe,"Restaurant, Bar, AC, Parking",images/image7.jpeg,View in Map
+Kasargod,Green Garden Resort,8508,Suites,"Restaurant, AC, Pet Friendly, Swimming Pool",images/image5.jpeg,View in Map
+Kasargod,Mountain View Inn,4697,Suites,"AC, Free Wi-Fi, Gym, Parking",images/image9.jpeg,View in Map
+Kasargod,Mountain View Inn,4731,Suites,"Restaurant, Gym, Free Wi-Fi, Parking",images/image13.jpeg,View in Map
+Kasargod,Green Garden Resort,8165,King Room,"AC, Bar, Gym, Pet Friendly",images/image12.jpeg,View in Map
+Kasargod,Heritage Retreat,8811,Deluxe,"Pet Friendly, Parking, Free Wi-Fi, Restaurant",images/image5.jpeg,View in Map
+Kasargod,Coastal Breeze Hotel,6371,King Room,"Bar, AC, Swimming Pool, Parking",images/image6.jpeg,View in Map
+Kasargod,Heritage Retreat,9539,King Room,"Free Wi-Fi, Spa, Parking, AC",images/image20.jpeg,View in Map
+Kasargod,Heritage Retreat,6680,King Room,"AC, Pet Friendly, Spa, Swimming Pool",images/image2.jpeg,View in Map
+Kasargod,Vineyard Villas,8190,Suites,"Free Wi-Fi, Gym, Bar, Spa",images/image10.jpeg,View in Map
+Kasargod,Sunset Resort,6781,Deluxe,"Restaurant, Bar, Swimming Pool, AC",images/image11.jpeg,View in Map
+Kasargod,Mountain View Inn,8217,Suites,"AC, Free Wi-Fi, Parking, Pet Friendly",images/image20.jpeg,View in Map

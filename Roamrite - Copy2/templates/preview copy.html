@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">'
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Transport Preview</title>
+    <style>
+        /* Similar styling to results.html */
+        body { background-color: #f4f4f9; padding: 20px; font-family: Arial, sans-serif; color: #333; }
+        h1 { text-align: center; color: #444; margin-bottom: 30px; }
+        .transport-card { 
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+         }
+         .card-content {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .card-left, .card-center, .card-right {
+            flex: 1;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .card-header {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .card-info {
+            font-size: 0.9em;
+            color: #666;
+        }
+        .show-more-button { text-align: center; margin-top: 20px; }
+        .show-more-button button {
+            padding: 10px 20px; font-size: 1em; background-color: #5a67d8;
+            color: white; border: none; border-radius: 5px; cursor: pointer;
+        }
+        .show-more-button button:hover { background-color: #434190; }
+         /* Container for the horizontal sections (row-wise display) */
+         .container {
+            margin: 20px;
+            padding: 10px;
+        }
+
+        /* Horizontal scrolling for each section */
+        .section {
+            margin-bottom: 30px;
+            padding: 10px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Flexbox container to display cards horizontally */
+        .card-row {
+            display: flex;
+            flex-wrap: nowrap;  /* Prevent wrapping to next line */
+            overflow-x: auto;  /* Enable horizontal scroll */
+            gap: 20px;
+            padding: 10px;
+        }
+
+        .card {
+            background-color: white;
+            margin-right: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            
+            /* Adjust the width and height of individual cards */
+            width: 1000px;  /* Set the desired width of each card */
+            height: 400px;  /* Set the desired height of each card */
+            
+        }
+
+
+        .card img {
+            width: 300px;
+            height: 200px;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .card .button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .card .button:hover {
+            background-color: #0056b3;
+        }
+        /* Chatbot container for bottom-right positioning */
+        .chatbot-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 100%;
+            max-width: 350px;
+            height: 60%;
+            max-height: 500px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 1000;
+            transition: max-height 0.3s ease;
+        }
+
+        /* Chatbot hidden state */
+        .collapsed {
+            max-height: 40px; /* Minimal height to show the header only */
+        }
+
+        /* Chatbot header styling */
+        .chatbot-header {
+            background-color: #5a67d8;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Collapse button styling */
+        .collapse-button {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.2em;
+            cursor: pointer;
+        }
+
+        /* Chat messages box with scroll functionality */
+        .chat-box {
+            padding: 20px;
+            flex-grow: 1;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Individual message styling */
+        .message {
+            margin-bottom: 10px;
+            padding: 10px 15px;
+            border-radius: 20px;
+            max-width: 80%;
+        }
+
+        /* Styling for user and bot messages */
+        .user-message {
+            background-color: #5a67d8;
+            color: #fff;
+            align-self: flex-end;
+        }
+
+        .bot-message {
+            background-color: #e2e8f0;
+            color: #333;
+            align-self: flex-start;
+        }
+
+        /* Input container at the bottom of the chatbot */
+        .input-container {
+            display: flex;
+            padding: 10px;
+            border-top: 1px solid #e2e8f0;
+            background-color: #f0f4f8;
+        }
+
+        /* Input styling with default placeholder */
+        .input-container input {
+            flex-grow: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        /* Button styling */
+        .input-container button {
+            margin-left: 10px;
+            padding: 10px 20px;
+            background-color: #5a67d8;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .input-container button:hover {
+            background-color: #434190;
+        }
+    </style>
+</head>
+<body>
+    <h1>Preview of Available Transport Options</h1>
+
+    <!-- Transport Options Display -->
+    {% for mode, transports in transport_by_mode.items() %}
+        <div id="mode_{{ mode }}" class="transport-mode-section">
+            <h2>{{ mode }}</h2>
+            <ul class="transport-list">
+                {% for transport in transports %}
+                    <li class="transport-card">
+                        <!-- Display details similar to results.html -->
+                        <div class="card-content">
+                            <div><strong>{{ transport['Start District'] }}</strong> to <strong>{{ transport['End District'] }}</strong></div>
+                            <div>Dept: {{ transport['Dept Hour'] }}:{{ transport['Dept Minute'] }}</div>
+                            <div>Arr: {{ transport['Arr Hour'] }}:{{ transport['Arr Minute'] }}</div>
+                            <div>Fare: ₹{{ transport['Calculated Fare'] }}</div>
+                        </div>
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endfor %}
+
+    <!-- Show More Button to View Full Results -->
+    <div class="show-more-button">
+        <form action="{{ url_for('get_transport_options') }}" method="POST">
+            <input type="hidden" name="source" value="{{ request.form['source'] }}">
+            <input type="hidden" name="destination" value="{{ request.form['destination'] }}">
+            <input type="hidden" name="date" value="{{ request.form['date'] }}">
+            <input type="hidden" name="time" value="{{ request.form['time'] }}">
+            <button type="submit">Show More Results</button>
+        </form>
+    </div>
+
+    <!-- Main Container for Accommodation Categories -->
+    <div class="container">
+        
+        <!-- Deluxe Section -->
+        <div class="section">
+            <h2>Deluxe</h2>
+            <div class="card-row">
+                {% for accommodation in accommodations %}
+                    {% if accommodation['Room Type'] == 'Deluxe' %}
+                        <div class="card">
+                            <img src="{{ url_for('static', filename='images/' + accommodation['Image']) }}" alt="{{ accommodation['Accommodation Name'] }}">
+                            <h3>{{ accommodation['Accommodation Name'] }}</h3>
+                            <p><strong>Price:</strong> ₹{{ accommodation['Price'] }}</p>
+                            <p><strong>Amenities:</strong> {{ accommodation['Amenities'] }}</p>
+                            <a href="#" class="button">View in Map</a>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Suites Section -->
+        <div class="section">
+            <h2>Suites</h2>
+            <div class="card-row">
+                {% for accommodation in accommodations %}
+                    {% if accommodation['Room Type'] == 'Suites' %}
+                        <div class="card">
+                            <img src="{{ url_for('static', filename='images/' + accommodation['Image']) }}" alt="{{ accommodation['Accommodation Name'] }}">
+                            <h3>{{ accommodation['Accommodation Name'] }}</h3>
+                            <p><strong>Price:</strong> ₹{{ accommodation['Price'] }}</p>
+                            <p><strong>Amenities:</strong> {{ accommodation['Amenities'] }}</p>
+                            <a href="#" class="button">View in Map</a>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- King Rooms Section -->
+        <div class="section">
+            <h2>King Rooms</h2>
+            <div class="card-row">
+                {% for accommodation in accommodations %}
+                    {% if accommodation['Room Type'] == 'King Room' %}
+                        <div class="card">
+                            <img src="{{ url_for('static', filename='images/' + accommodation['Image']) }}" alt="{{ accommodation['Accommodation Name'] }}">
+                            <h3>{{ accommodation['Accommodation Name'] }}</h3>
+                            <p><strong>Price:</strong> ₹{{ accommodation['Price'] }}</p>
+                            <p><strong>Amenities:</strong> {{ accommodation['Amenities'] }}</p>
+                            <a href="#" class="button">View in Map</a>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+
+        
+
+    </div>
+    <!-- Chatbot container with header and collapse button -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header">
+            RoamRite AI
+            <button class="collapse-button" onclick="toggleCollapse()">−</button>
+        </div>
+        <div class="chat-box" id="chat-box"></div>
+        <div class="input-container">
+            <input type="text" id="user-input" placeholder="Type here">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        // Function to toggle collapse state of chatbot
+        function toggleCollapse() {
+            const chatbotContainer = document.getElementById("chatbot-container");
+            chatbotContainer.classList.toggle("collapsed");
+
+            // Update button symbol
+            const collapseButton = document.querySelector(".collapse-button");
+            collapseButton.textContent = chatbotContainer.classList.contains("collapsed") ? "+" : "−";
+        }
+
+        // Function to add messages to the chat box
+        function addMessage(message, sender) {
+            const chatBox = document.getElementById("chat-box");
+            const messageElem = document.createElement("div");
+            messageElem.classList.add("message", sender === "user" ? "user-message" : "bot-message");
+            messageElem.textContent = message;
+            messageElem.innerHTML = message.replace(/\n/g, "<br>");
+            chatBox.appendChild(messageElem);
+            chatBox.scrollTop = chatBox.scrollHeight; // Scroll to the latest message
+        }
+
+        // Function to send a message to the backend
+        async function sendMessage() {
+            const userInput = document.getElementById("user-input");
+            const message = userInput.value.trim();
+            if (message) {
+                // Display user message
+                addMessage(message, "user");
+                userInput.value = ""; // Clear input field
+
+                // Send request to the Flask API
+                const response = await fetch("http://127.0.0.1:5000/chatbot", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({ message: message })
+                });
+
+                const data = await response.json();
+                addMessage(data.response, "bot"); // Display bot response
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Results</title>
+    <style>
+        /* Root colors */
+        :root {
+            --black: #1a1a1a;
+            --white: #fff;
+            --blue: #5a67d8;  /* Primary color */
+            --blue-hover: #4c51bf; /* Hover color */
+            --blue-outline: #5a67d8; /* Outline color for inactive buttons */
+        }
+
+        /* Page Layout */
+
+        
+        body {
+            background-color: #f4f4f9;
+            padding: 20px;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #444;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #555;
+            margin-top: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        /* Filter Section */
+        .filters {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .filters * {
+            display: inline-block;
+        }
+
+        /* Mode Buttons */
+        .filters label {
+            padding: 0.5rem 1rem;
+            margin: 0.25rem;
+            border-radius: 2rem;
+            min-width: 70px;
+            line-height: normal;
+            cursor: pointer;
+            background-color: transparent;
+            color: var(--blue);
+            font-weight: bold;
+            border: 2px solid var(--blue-outline);
+            transition: all 0.3s ease;
+        }
+
+        .filters label:hover {
+            background-color: var(--blue-hover);
+            color: var(--white);
+            border-color: var(--blue-hover);
+        }
+
+        .filters label.active {
+            background-color: var(--blue);
+            color: var(--white);
+            border-color: var(--blue); /* Active button gets solid background and no outline */
+        }
+
+        /* Transport List Layout */
+        .transport-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        /* Transport Card Layout */
+        .transport-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Transport Card Layout for 3 vertical splits */
+        .card-content {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .card-left, .card-center, .card-right {
+            flex: 1;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .card-header {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .card-info {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        /* Fares Section (Horizontal Split) */
+        .fare-section {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            margin-top: 10px;
+        }
+
+        .fare-box {
+            background-color: #f4f4f9;
+            padding: 10px;
+            margin: 0 5px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+            width: 120px;
+            margin: 10px 30px 10px 0;
+
+        }
+
+        .fare-box strong {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        /* Submit Button Styling */
+        .submit-button {
+            align-self: flex-start;
+            padding: 8px 12px;
+            font-size: 0.9em;
+            color: #fff;
+            background-color: var(--blue);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background-color: var(--blue-hover);
+        }
+
+        /* Back Button Styling */        
+        .back-button {
+            align-self: flex-start;
+            padding: 8px 12px;
+            font-size: 0.9em;
+            color: #fff;
+            background-color: #3d3d3d;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: var(--blue-hover);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Available Transport Options</h1>
+
+    <button class="back-button" onclick="history.back()"><- Back</button>
+
+    <!-- Mode Buttons (Filters) -->
+    <div class="filters">
+
+
+        {% for mode, transports in transport_by_mode.items() %}
+            <label onclick="filterTransports('{{ mode }}')" class="mode-button {% if mode == 'Bus' %}active{% endif %}">{{ mode }}</label>
+        {% endfor %}
+    </div>
+
+    <!-- Transport Options Display -->
+    {% for mode, transports in transport_by_mode.items() %}
+        <div id="mode_{{ mode }}" class="transport-mode-section">
+            <h2>{{ mode }}</h2>
+            <ul class="transport-list">
+                {% for transport in transports %}
+                    <li class="transport-card transport-item" data-mode="{{ mode }}">
+                        <form action="{{ url_for('details') }}" method="POST">
+                            <input type="hidden" name="start_district" value="{{ transport['Start District'] }}">
+                            <input type="hidden" name="end_district" value="{{ transport['End District'] }}">
+                            <input type="hidden" name="mode" value="{{ transport['Mode'] }}">
+                            <input type="hidden" name="transport_name" value="{{ transport['Transport Name'] }}">
+                            <input type="hidden" name="dept_hour" value="{{ transport['Dept Hour'] }}">
+                            <input type="hidden" name="dept_minute" value="{{ transport['Dept Minute'] }}">
+                            <input type="hidden" name="arr_hour" value="{{ transport['Arr Hour'] }}">
+                            <input type="hidden" name="arr_minute" value="{{ transport['Arr Minute'] }}">
+                            <input type="hidden" name="duration" value="{{ transport['Duration (min)'] }}">
+                            <input type="hidden" name="distance" value="{{ transport['Distance (km)'] }}">
+                            <input type="hidden" name="base_fare" value="{{ transport['Base Fare'] }}">
+
+                            <div class="card-content">
+                                <!-- Left Section: Source and Dept Time -->
+                                <div class="card-left">
+                                    <div class="card-header">{{ transport['Start District'] }}</div>
+                                    <div class="card-info">Dept: {{ transport['Dept Hour'] }}:{{ transport['Dept Minute'] }}</div>
+                                </div>
+
+                                <!-- Center Section: Duration and Distance -->
+                                <div class="card-center">
+                                    <div class="card-info"><strong>Duration:</strong> {{ transport['Duration (min)'] }} min</div>
+                                    <div class="card-info"><strong>Distance:</strong> {{ transport['Distance (km)'] }} km</div>
+                                </div>
+
+                                <!-- Right Section: Destination and Arrival Time -->
+                                <div class="card-right">
+                                    <div class="card-header">{{ transport['End District'] }}</div>
+                                    <div class="card-info">Arr: {{ transport['Arr Hour'] }}:{{ transport['Arr Minute'] }}</div>
+                                </div>
+                            </div>
+
+                            <!-- Fare Section (Horizontal Split) -->
+                            <div class="fare-section">
+                                {% if transport['Mode'] == 'Bus' %}
+                                    <div class="fare-box">
+                                        <strong>Base Fare</strong><br>
+                                        <div>₹{{ transport['Base Fare'] }}</div>
+                                    </div>
+                                {% elif transport['Mode'] == 'Train' %}
+                                    <div class="fare-box">
+                                        <strong>General</strong><br>
+                                        <div>₹{{ transport['Base Fare'] + 20 }}</div>
+                                    </div>
+                                    <div class="fare-box">
+                                        <strong>AC</strong><br>
+                                        <div>₹{{ transport['Base Fare'] + 300 }}</div>
+                                    </div>
+                                {% elif transport['Mode'] == 'Flight' %}
+                                    <div class="fare-box">
+                                        <strong>Economy</strong><br>
+                                        <div>₹{{ transport['Base Fare'] }}</div>
+                                    </div>
+                                    <div class="fare-box">
+                                        <strong>Business</strong><br>
+                                        <div>₹{{ transport['Base Fare'] * 1.5 }}</div>
+                                    </div>
+                                {% elif transport['Mode'] == 'Cab' %}
+                                    <div class="fare-box">
+                                        <strong>4-Seater</strong><br>
+                                        <div>₹{{ transport['Base Fare'] + transport['Distance (km)'] * 12 }}</div>
+                                    </div>
+                                    <div class="fare-box">
+                                        <strong>7-Seater</strong><br>
+                                        <div>₹{{ transport['Base Fare'] * 1 + transport['Distance (km)'] * 15 }}</div>
+                                    </div>
+                                {% endif %}
+                            </div>
+
+                            <button type="submit" class="submit-button">View Details</button>
+                        </form>
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endfor %}
+
+    <script>
+              // Function to filter transports based on the mode selected
+              function filterTransports(mode) {
+            var buttons = document.querySelectorAll('.mode-button');
+            buttons.forEach(function(button) {
+                button.classList.remove('active');
+            });
+
+            var selectedButton = document.querySelector(`label[onclick="filterTransports('${mode}')"]`);
+            selectedButton.classList.add('active');
+
+            var sections = document.querySelectorAll('.transport-mode-section');
+            sections.forEach(function(section) {
+                section.style.display = 'none';  // Hide all sections
+            });
+
+            var selectedSection = document.getElementById('mode_' + mode);
+            if (selectedSection) {
+                selectedSection.style.display = 'block';  // Show selected mode section
+            }
+        }
+
+        // Initialize by showing Bus as active by default
+        window.onload = function() {
+            var sections = document.querySelectorAll('.transport-mode-section');
+            sections.forEach(function(section) {
+                section.style.display = 'none';  // Hide all sections by default
+            });
+
+            // Show the Bus section by default
+            var busSection = document.getElementById('mode_Bus');
+            if (busSection) {
+                busSection.style.display = 'block';  // Show Bus section
+            }
+
+            // Highlight Bus button by default
+            var busButton = document.querySelector('label[onclick="filterTransports(\'Bus\')"]');
+            if (busButton) {
+                busButton.classList.add('active');
+            }
+        };
+    </script>
+</body>
+</html>

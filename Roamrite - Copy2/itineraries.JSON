@@ -1,0 +1,272 @@
+{
+    "trivandrum": {
+        "2-day": [
+            "Day 1: Visit Padmanabhaswamy Temple and Napier Museum.",
+            "Day 2: Spend the day at Kovalam Beach and enjoy the sunset."
+        ],
+        "3-day": [
+            "Day 1: Visit Padmanabhaswamy Temple and explore the nearby market.",
+            "Day 2: Spend the day at Kovalam Beach and enjoy the sunset.",
+            "Day 3: Visit Napier Museum and Zoo, then relax at Shangumugham Beach."
+        ],
+        "5-day": [
+            "Day 1: Explore Padmanabhaswamy Temple and nearby attractions.",
+            "Day 2: Spend a day at Kovalam Beach, with time for water sports and sunset views.",
+            "Day 3: Visit the Napier Museum, Zoo, and Kanakakkunnu Palace.",
+            "Day 4: Day trip to Ponmudi Hills for trekking and scenic views.",
+            "Day 5: Relax at Shangumugham Beach and explore Veli Tourist Village."
+        ]
+    },
+    "kochi": {
+        "2-day": [
+            "Day 1: Visit Fort Kochi, Chinese fishing nets, and St. Francis Church.",
+            "Day 2: Explore Mattancherry Palace and Jew Town."
+        ],
+        "3-day": [
+            "Day 1: Visit Fort Kochi and its famous landmarks.",
+            "Day 2: Explore Mattancherry Palace and Paradesi Synagogue.",
+            "Day 3: Take a backwater tour or visit Marine Drive."
+        ],
+        "5-day": [
+            "Day 1: Visit Fort Kochi, Chinese fishing nets, and St. Francis Church.",
+            "Day 2: Spend the day exploring Mattancherry Palace, Paradesi Synagogue, and Jew Town.",
+            "Day 3: Take a backwater tour through Kochi’s scenic canals.",
+            "Day 4: Visit Cherai Beach and relax by the Arabian Sea.",
+            "Day 5: Explore Marine Drive and local markets for shopping."
+        ]
+    },
+    "alappuzha": {
+        "2-day": [
+            "Day 1: Houseboat cruise on the backwaters and visit Alappuzha Beach.",
+            "Day 2: Explore Marari Beach and relax."
+        ],
+        "3-day": [
+            "Day 1: Take a houseboat cruise through Alappuzha’s scenic backwaters.",
+            "Day 2: Visit Alappuzha Beach and lighthouse, then explore Marari Beach.",
+            "Day 3: Discover Krishnapuram Palace and nearby village life."
+        ],
+        "5-day": [
+            "Day 1: Houseboat cruise along the Alappuzha backwaters.",
+            "Day 2: Visit Alappuzha Beach, lighthouse, and local markets.",
+            "Day 3: Day trip to Marari Beach for relaxation and beach activities.",
+            "Day 4: Explore Krishnapuram Palace and Mannarasala Temple.",
+            "Day 5: Visit Pathiramanal Island for bird watching and scenic views."
+        ]
+    },
+    "alleppey": {
+        "2-day": [
+            "Day 1: Houseboat cruise on the backwaters and visit Alappuzha Beach.",
+            "Day 2: Explore Marari Beach and relax."
+        ],
+        "3-day": [
+            "Day 1: Take a houseboat cruise through Alappuzha’s scenic backwaters.",
+            "Day 2: Visit Alappuzha Beach and lighthouse, then explore Marari Beach.",
+            "Day 3: Discover Krishnapuram Palace and nearby village life."
+        ],
+        "5-day": [
+            "Day 1: Houseboat cruise along the Alappuzha backwaters.",
+            "Day 2: Visit Alappuzha Beach, lighthouse, and local markets.",
+            "Day 3: Day trip to Marari Beach for relaxation and beach activities.",
+            "Day 4: Explore Krishnapuram Palace and Mannarasala Temple.",
+            "Day 5: Visit Pathiramanal Island for bird watching and scenic views."
+        ]
+    },
+    "kannur": {
+        "2-day": [
+            "Day 1: Visit St. Angelo’s Fort and Payyambalam Beach.",
+            "Day 2: Explore Arakkal Museum and Muzhappilangad Drive-in Beach."
+        ],
+        "3-day": [
+            "Day 1: Explore St. Angelo’s Fort and Payyambalam Beach.",
+            "Day 2: Visit Arakkal Museum and Muzhappilangad Drive-in Beach.",
+            "Day 3: Discover Parassinikadavu Muthappan Temple and Snake Park."
+        ],
+        "5-day": [
+            "Day 1: Visit St. Angelo’s Fort and enjoy the sunset at Payyambalam Beach.",
+            "Day 2: Explore Arakkal Museum and Muzhappilangad Drive-in Beach.",
+            "Day 3: Discover Parassinikadavu Muthappan Temple and Snake Park.",
+            "Day 4: Day trip to Kannur Lighthouse and Baby Beach.",
+            "Day 5: Relax at Thottada Beach and visit local handloom weaving centers."
+        ]
+    },
+    "wayanad": {
+        "2-day": [
+            "Day 1: Visit Edakkal Caves and Soochipara Waterfalls.",
+            "Day 2: Explore Wayanad Wildlife Sanctuary and nearby tea plantations."
+        ],
+        "3-day": [
+            "Day 1: Explore Edakkal Caves and take in the views at Phantom Rock.",
+            "Day 2: Visit Wayanad Wildlife Sanctuary and Soochipara Waterfalls.",
+            "Day 3: Discover Banasura Sagar Dam and Karapuzha Dam for scenic views."
+        ],
+        "5-day": [
+            "Day 1: Visit Edakkal Caves and enjoy the scenic views at Phantom Rock.",
+            "Day 2: Explore Wayanad Wildlife Sanctuary and take a jungle safari.",
+            "Day 3: Discover Soochipara Waterfalls and nearby Chembra Peak.",
+            "Day 4: Visit Banasura Sagar Dam and enjoy a boat ride.",
+            "Day 5: Explore Karapuzha Dam and relax amidst tea and coffee plantations."
+        ]
+    },
+        "kollam": {
+            "2-day": [
+                "Day 1: Visit Kollam Beach and Thangassery Lighthouse.",
+                "Day 2: Take a backwater cruise on Ashtamudi Lake and explore Munroe Island."
+            ],
+            "3-day": [
+                "Day 1: Explore Kollam Beach, Thangassery Lighthouse, and Thirumullavaram Beach.",
+                "Day 2: Backwater cruise on Ashtamudi Lake and visit the historic Pullichira Church.",
+                "Day 3: Visit Jatayu Earth's Center and experience the cable car ride."
+            ],
+            "5-day": [
+                "Day 1: Visit Kollam Beach, Thangassery Lighthouse, and local markets.",
+                "Day 2: Backwater cruise on Ashtamudi Lake and explore Munroe Island.",
+                "Day 3: Visit Jatayu Earth's Center and Palaruvi Waterfalls.",
+                "Day 4: Explore Thenmala Ecotourism for trekking and adventure activities.",
+                "Day 5: Relax at Thirumullavaram Beach and visit the Sasthamkotta Lake."
+            ]
+        },
+        "pathanamthitta": {
+            "2-day": [
+                "Day 1: Visit Aranmula Parthasarathy Temple and Aranmula Boat Race site.",
+                "Day 2: Explore Konni Elephant Training Center and Adavi Eco-Tourism."
+            ],
+            "3-day": [
+                "Day 1: Visit Aranmula Parthasarathy Temple and explore traditional mirror making.",
+                "Day 2: Explore Konni Elephant Training Center and Gavi Ecotourism.",
+                "Day 3: Visit Perunthenaruvi Waterfalls and enjoy nature trails."
+            ],
+            "5-day": [
+                "Day 1: Explore Aranmula Temple and local craftsmanship.",
+                "Day 2: Visit Konni Elephant Training Center and Adavi Eco-Tourism for coracle rafting.",
+                "Day 3: Trekking and wildlife spotting at Gavi Ecotourism.",
+                "Day 4: Visit Perunthenaruvi Waterfalls and Kaviyoor Mahadeva Temple.",
+                "Day 5: Experience local culture and cuisine in rural villages."
+            ]
+        },
+        "kottayam": {
+            "2-day": [
+                "Day 1: Visit Thirunakkara Mahadeva Temple and Kottayam town.",
+                "Day 2: Explore Kumarakom Bird Sanctuary and enjoy a backwater cruise."
+            ],
+            "3-day": [
+                "Day 1: Explore Kottayam town and Thirunakkara Mahadeva Temple.",
+                "Day 2: Visit Kumarakom Bird Sanctuary and Pathiramanal Island.",
+                "Day 3: Visit Vaikom Mahadeva Temple and experience a village tour."
+            ],
+            "5-day": [
+                "Day 1: Explore Kottayam town, churches, and local markets.",
+                "Day 2: Visit Kumarakom Bird Sanctuary and stay in a houseboat.",
+                "Day 3: Explore Pathiramanal Island and Aruvikkuzhi Waterfalls.",
+                "Day 4: Visit Vaikom Mahadeva Temple and participate in local cultural activities.",
+                "Day 5: Trek to Illikkal Kallu for panoramic views."
+            ]
+        },
+        "idukki": {
+            "2-day": [
+                "Day 1: Visit Munnar's tea plantations and Mattupetty Dam.",
+                "Day 2: Explore Eravikulam National Park and Echo Point."
+            ],
+            "3-day": [
+                "Day 1: Explore Munnar's tea plantations and the Tea Museum.",
+                "Day 2: Visit Eravikulam National Park and Lakkam Waterfalls.",
+                "Day 3: Discover Top Station and Kundala Lake."
+            ],
+            "5-day": [
+                "Day 1: Visit Munnar's tea plantations, Tea Museum, and Pothamedu Viewpoint.",
+                "Day 2: Explore Eravikulam National Park and Lakkam Waterfalls.",
+                "Day 3: Visit Top Station, Echo Point, and Kundala Lake.",
+                "Day 4: Explore Marayoor Sandalwood Forests and Chinnar Wildlife Sanctuary.",
+                "Day 5: Visit Idukki Arch Dam and Cheruthoni Dam."
+            ]
+        },
+        "thrissur": {
+            "2-day": [
+                "Day 1: Visit Vadakkunnathan Temple and Thrissur Zoo.",
+                "Day 2: Explore Guruvayur Temple and Punnathur Kotta Elephant Sanctuary."
+            ],
+            "3-day": [
+                "Day 1: Explore Vadakkunnathan Temple and Thrissur Zoo.",
+                "Day 2: Visit Guruvayur Temple and Mammiyoor Temple.",
+                "Day 3: Explore Athirappilly Waterfalls and Vazhachal Falls."
+            ],
+            "5-day": [
+                "Day 1: Visit Vadakkunnathan Temple and local cultural centers.",
+                "Day 2: Explore Guruvayur Temple, Elephant Sanctuary, and Chavakkad Beach.",
+                "Day 3: Visit Athirappilly and Vazhachal Waterfalls.",
+                "Day 4: Explore Cheruthuruthy and Kerala Kalamandalam for classical arts.",
+                "Day 5: Visit Peechi Dam and enjoy boating."
+            ]
+        },
+        "palakkad": {
+            "2-day": [
+                "Day 1: Visit Palakkad Fort and Malampuzha Dam and Gardens.",
+                "Day 2: Explore Silent Valley National Park."
+            ],
+            "3-day": [
+                "Day 1: Visit Palakkad Fort and Malampuzha Dam with ropeway ride.",
+                "Day 2: Explore Silent Valley National Park.",
+                "Day 3: Visit Nelliyampathy Hills for trekking and viewpoints."
+            ],
+            "5-day": [
+                "Day 1: Explore Palakkad Fort and Tipu Sultan's Fort.",
+                "Day 2: Visit Malampuzha Dam, Gardens, and Rock Garden.",
+                "Day 3: Explore Silent Valley National Park.",
+                "Day 4: Trekking in Nelliyampathy Hills and Seetharkundu Viewpoint.",
+                "Day 5: Visit Parambikulam Wildlife Sanctuary."
+            ]
+        },
+        "malappuram": {
+            "2-day": [
+                "Day 1: Visit Kottakkunnu Park and Thirunavaya Temple.",
+                "Day 2: Explore Nilambur Teak Museum and Conolly's Plot."
+            ],
+            "3-day": [
+                "Day 1: Explore Kottakkunnu Park and local heritage sites.",
+                "Day 2: Visit Thirunavaya Temple and Kadalundi Bird Sanctuary.",
+                "Day 3: Explore Nilambur Teak Museum and Adyanpara Waterfalls."
+            ],
+            "5-day": [
+                "Day 1: Visit Kottakkunnu Park and Pazhayangadi Mosque.",
+                "Day 2: Explore Thirunavaya Temple and participate in cultural activities.",
+                "Day 3: Visit Nilambur Teak Museum and Conolly's Plot.",
+                "Day 4: Discover Adyanpara Waterfalls and Nedumkayam Rainforest.",
+                "Day 5: Experience local arts like Duffmuttu and Oppana."
+            ]
+        },
+        "kozhikode": {
+            "2-day": [
+                "Day 1: Visit Kozhikode Beach, Lighthouse, and Dolphin's Point.",
+                "Day 2: Explore Mananchira Square and Kappad Beach."
+            ],
+            "3-day": [
+                "Day 1: Explore Kozhikode Beach and taste local cuisine.",
+                "Day 2: Visit Kappad Beach where Vasco da Gama landed.",
+                "Day 3: Explore Beypore Port and shipbuilding yard."
+            ],
+            "5-day": [
+                "Day 1: Visit Kozhikode Beach, Lighthouse, and local markets.",
+                "Day 2: Explore Kappad Beach and Thikkoti Light House.",
+                "Day 3: Visit Beypore Port and Thusharagiri Waterfalls.",
+                "Day 4: Trekking to Thusharagiri Waterfalls and enjoy nature.",
+                "Day 5: Explore Pazhassi Raja Museum and Art Gallery."
+            ]
+        },
+        "kasargod": {
+            "2-day": [
+                "Day 1: Visit Bekal Fort and Bekal Beach.",
+                "Day 2: Explore Chandragiri Fort and Ananthapura Lake Temple."
+            ],
+            "3-day": [
+                "Day 1: Explore Bekal Fort and enjoy sunset at Bekal Beach.",
+                "Day 2: Visit Chandragiri Fort and Valiyaparamba Backwaters.",
+                "Day 3: Explore Ranipuram Hills for trekking and nature walks."
+            ],
+            "5-day": [
+                "Day 1: Visit Bekal Fort, Beach, and Kappil Beach.",
+                "Day 2: Explore Chandragiri Fort and take a houseboat cruise.",
+                "Day 3: Visit Ananthapura Lake Temple and Madhur Temple.",
+                "Day 4: Trekking in Ranipuram Hills and enjoy the biodiversity.",
+                "Day 5: Experience Theyyam performance and visit Malik Deenar Mosque."
+                ]
+    }
+}

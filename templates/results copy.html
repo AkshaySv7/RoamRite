@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Results</title>
+</head>
+<body>
+    <h1>Available Transport Options</h1>
+
+    {% for mode, transports in transport_by_mode.items() %}
+        <h2>{{ mode }}</h2>
+        <ul>
+            {% for transport in transports %}
+                <li>
+                    <a href="{{ url_for('details', mode=mode, transport_name=transport['Transport Name']) }}">
+                        {{ transport['Transport Name'] }} - Departure: {{ transport['Dept Hour'] }}:{{ transport['Dept Minute'] }} - Arrival: {{ transport['Arr Hour'] }}:{{ transport['Arr Minute'] }} - Duration: {{ transport['Duration (min)'] }} min - Distance: {{ transport['Distance (km)'] }} km - Fare: ₹{{ transport['Base Fare'] }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% endfor %}
+
+</body>
+</html>

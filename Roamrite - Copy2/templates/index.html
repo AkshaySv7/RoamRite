@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan your Journey</title>
+
+
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Page Layout */
+        .main-container {
+            background: linear-gradient(to bottom right, #f0f4ff, #ffe5e5);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Container Styling */
+        .container {
+            max-width: 800px;
+            width : 70%;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #444;
+            margin-bottom: 30px;
+        }
+
+        /* Form Styling */
+        .form-container {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-container label {
+            display: block;
+            font-size: 1em;
+            margin-bottom: 10px;
+            color: #555;
+            text-align: left;
+        }
+
+        .form-container select,
+        .form-container input {
+            width: 100%;
+            padding: 12px;
+            font-size: 1em;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            color: #333;
+        }
+
+        .form-container button {
+            display: inline-block;
+            width: 100%;
+            padding: 14px;
+            background-color: #333;
+            color: white;
+            border-radius: 8px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            border: none;
+        }
+
+        .form-container button:hover {
+            background-color: #555;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="main-container">
+    <div class="container">
+        <h1>Plan your Journey</h1>
+
+        <!-- Form to input source, destination, time, and date -->
+        <div class="form-container">
+            <form action="/preview" method="POST">
+                <label for="source">Source:</label>
+                <select name="source" id="source">
+                    {% for district in districts %}
+                        <option value="{{ district }}" {% if district == "Ernakulam" %}selected{% endif %}>{{ district }}</option>            
+                    {% endfor %}
+                </select>
+
+                <label for="destination">Destination:</label>
+                <select name="destination" id="destination">
+                    {% for district in districts %}
+                        <option value="{{ district }}">{{ district }}</option>
+                    {% endfor %}
+                </select>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+                
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <button type="submit">Find Transport Options</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
